@@ -63,7 +63,7 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Jerome Quintin"
+  name   : "Jérôme Quintin"
   avatar : "/assets/images/bio-photo.jpg"
   #bio    : "Theoretical Cosmologist"
   location         : "Montréal (Québec), Canada"
